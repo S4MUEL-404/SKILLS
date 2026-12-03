@@ -1,0 +1,7 @@
+interface:
+  display_name: "S4 Q&A"
+  short_description: "Clarify task requirements one numbered question at a time"
+  default_prompt: "Use $s4-qna to clarify this task one numbered question at a time, using the display language indicated by my request and conversation. Get my final confirmation before starting."
+
+policy:
+  allow_implicit_invocation: false
