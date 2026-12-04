@@ -1,0 +1,12 @@
+interface:
+  display_name: "S4 Ilustration Geometric"
+  short_description: "Redraw a photo as a square retro geometric illustration"
+  default_prompt: "Use $s4-illustration-geometric to redraw my attached photo as a square retro geometric illustration. Follow the language of my request."
+
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
